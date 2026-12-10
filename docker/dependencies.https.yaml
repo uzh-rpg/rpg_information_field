@@ -1,0 +1,39 @@
+# Same repositories as ../dependencies.yaml, but over HTTPS and pinned to the commits
+# that were master HEAD on 2026-12-06 (used for the OSRR replication).
+repositories:
+  catkin_simple:
+    type: git
+    url: https://github.com/catkin/catkin_simple.git
+    version: 0e62848b12da76c8cc58a1add42b4f894d1ac21e
+  eigen_catkin:
+    type: git
+    url: https://github.com/ethz-asl/eigen_catkin.git
+    version: 3323b388540fa95ec9da6f9cd887f70ead055edb
+  glog_catkin:
+    type: git
+    url: https://github.com/ethz-asl/glog_catkin.git
+    version: 40a9edadd15c59f8b57dc947d0135b0a007ea10b
+  minkindr:
+    type: git
+    url: https://github.com/ethz-asl/minkindr.git
+    version: 564f12639a8447d4d3e5e7707851424302941056
+  voxblox:
+    type: git
+    url: https://github.com/ethz-asl/voxblox.git
+    version: c8066b04075d2fee509de295346b1c0b788c4f38
+  eigen_checks:
+    type: git
+    url: https://github.com/ethz-asl/eigen_checks.git
+    version: 22a6247a3df11bc285d43d1a030f4e874a413997
+  gflags_catkin:
+    type: git
+    url: https://github.com/ethz-asl/gflags_catkin.git
+    version: fc38fc525f7d48881aebb27a7b9978453556bbd4
+  minkindr_ros:
+    type: git
+    url: https://github.com/ethz-asl/minkindr_ros.git
+    version: 5528b042124fe056a7cf53f96c8b39e1e32ec2b9
+  protobuf_catkin:
+    type: git
+    url: https://github.com/ethz-asl/protobuf_catkin.git
+    version: 721a6cc17e7e937e7accfb88a9967b26134db6f9
